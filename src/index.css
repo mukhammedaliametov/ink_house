@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;800;900&display=swap');
+@import 'tailwindcss';
+
+@theme{
+    --font-raleway: 'Raleway', sans-serif;
+    --color-primary-black: #2C2D35;
+    --color-primary-green: #598D66;
+}

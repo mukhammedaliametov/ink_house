@@ -1,0 +1,29 @@
+import React from "react";
+import Logo from "../assets/logo.svg";
+import { FiShoppingCart } from "react-icons/fi";
+
+const Header = () => {
+  return (
+    <div className="bg-[#E1EDE6] fixed w-full font-raleway">
+        <div className="max-w-[1090px] mx-auto px-[16px] lg:px-0 flex flex-col md:flex-row items-center justify-between h-auto md:h-[80px]">
+      <a href="#" className="pt-[10px] md:pt-0">
+        <img src={Logo} alt="logo" className="w-[120px] md:w-auto" />
+      </a>
+      <nav className="flex justify-between md:justify-items-normal w-full md:w-auto items-center font-[500] text-primary-black pb-[10px] border-t border-[#C3D1C6] md:border-none pt-[10px] md:pt-0 mt-[10px]">
+        <div className="flex items-center gap-[20px] md:gap-[40px] mr-[20px] md:mr-[40px] text-[14px] md:text-[16px]">
+          <a href="#">Репродукции</a>
+          <a href="#">Новинки</a>
+          <a href="#">О нас</a>
+        </div>
+        <div>
+          <a href="#">
+            <FiShoppingCart className="text-[16px] md:text-[18px]" />
+          </a>
+        </div>
+      </nav>
+        </div>
+    </div>
+  );
+};
+
+export default Header;
