@@ -1,0 +1,15 @@
+String(son) → sonni matnga o‘giradi.
+let a = 123;
+console.log(String(a)); // "123"
+
+
+Number(matn) → matnni songa o‘giradi.
+let b = "45";
+console.log(Number(b)); // 45
+
+
+Boolean(narsa) → true/false qiladi.
+console.log(Boolean(1));  // true
+console.log(Boolean(0));  // false
+
+Xullas: String → yozuvga, Number → raqamga, Boolean → ha/yo‘qqa aylantiradi.
